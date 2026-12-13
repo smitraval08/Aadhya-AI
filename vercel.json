@@ -1,8 +1,10 @@
+
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "functions": {
     "api/index.js": {
-      "maxDuration": 60
+      "maxDuration": 60,
+      "includeFiles": "node_modules/sql.js/dist/sql-wasm.wasm"
     }
   },
   "rewrites": [
